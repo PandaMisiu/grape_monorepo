@@ -1,0 +1,30 @@
+TODO: 
+
+REGISTER PAGE:
+- walidacja
+- error feedback przy exception
+- styling/design
+- date picker
+
+LOGIN PAGE:
+- walidacja
+- error feedback przy exception
+- styling/design
+
+
+PERMISSIONS:
+Przy dodawaniu roli position jest ustawiany jako ostatni.
+Zrobić przycisk "Reorder roles" i tam zrobić drag menu i wysyłać nowy order ról.
+Wtedy wysłać też refresh ról do userów na socker serwera
+
+USERS:
+Dodać mechanizm, że jeśli znajdziemy jakieś nowe userID to fetchujemy dane tego usera i zapisujemy w pamięci (w liście), a jak już są dane to nic nie fetchujemy.
+
+
+WALIDACJA:
+access-token - short lived, 15 minut, w localStorage - do każdego requesta
+refresh-token - long lived, 30 dni, jako http-cookie, jak access-token expiration date będzie 13 minut to wysyłamy requesta o refresh o przesyłamy refresh-token i otrzymujemy nowy access
+
+
+MESSAGES:
+Nie ma już pola displayUsername, tylko userID

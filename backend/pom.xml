@@ -1,0 +1,28 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.mb</groupId>
+  <artifactId>backend</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.4.2</version>
+  </parent>
+
+  <modules>
+    <module>auth-service</module>
+    <module>user-service</module>
+    <module>server-service</module>
+    <module>message-service</module>
+    <module>voice-service</module>
+    <module>image-service</module>
+    <!-- <module>gateway</module> -->
+  </modules>
+
+  <dependencyManagement>
+    <dependencies>
+    </dependencies>
+  </dependencyManagement>
+</project>

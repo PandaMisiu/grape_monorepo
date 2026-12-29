@@ -1,0 +1,6 @@
+/frontend/node_modules
+/backend/**/target
+/.idea
+/.vscode
+.env
+/backend/docker-compose.yml

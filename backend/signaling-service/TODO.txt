@@ -1,0 +1,8 @@
+handle:
+
+"server-kick" - tutaj też usuwanie in real time
+"server-ban" - i tutaj usuwanie usera In real time i wyświetlanie bana
+"server-role-create"
+"server-role-edit"
+"server-role-delete"
+"server-role-reorder" fetch roles again

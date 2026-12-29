@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+/* @import "tw-animate-css"; */
+
+@custom-variant dark (&:is(.dark *));
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+.no-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-scroll);
+  border-radius: 8px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@theme {
+  --font-prompt: Prompt, sans-serif, Arial;
+  --font-nunito: Nunito, sans-serif, Arial;
+
+  --color-background: #212529;
+  --color-scroll: #43464a;
+
+  /* GRAY */
+  --color-cst-gray-900: #121314;
+  --color-cst-gray-800: #212529;
+  --color-cst-gray-750: #25282b;
+  --color-cst-gray-725: #2b3036;
+  --color-cst-gray-700: #343a40;
+  --color-cst-gray-600: #495057;
+  --color-cst-gray-550: #555d66;
+  --color-cst-gray-525: #60666f;
+  --color-cst-gray-500: #6c757d;
+  --color-cst-gray-400: #adb5bd;
+  --color-cst-gray-300: #ced4da;
+  --color-cst-gray-200: #dee2e6;
+  --color-cst-gray-100: #e9ecef;
+  --color-cst-gray-50: #f8f9fa;
+
+  /* GREEN */
+  --color-cst-green-800: #003d30;
+  --color-cst-green-700: #005341;
+  --color-cst-green-600: #006652;
+  --color-cst-green-500: #007a5e;
+  --color-cst-green-400: #008f70;
+  --color-cst-green-300: #00a685;
+  --color-cst-green-200: #5a9c89;
+  --color-cst-green-100: #7fb7a3;
+  --color-cst-green-50: #a3d2be;
+
+  /* --color-cst-orange-200: #40916c; */
+
+  /* FONTS */
+  --color-font-primary: #e7e7e7;
+  --color-font-secondary: #dadada;
+  --color-font-muted: #adb5bd;
+
+  /* ERROR */
+  --color-error-700: #6a040f;
+  --color-error-500: #9d0208;
+  --color-error-400: #d0021b;
+  --color-error-300: #c0392b;
+  --color-error-200: #f2112c;
+  /* --color-customPurpleDarkest: #10002b;
+  --color-customPurpleDarker: #240046;
+  --color-customPurpleDark: #3c096c;
+  --color-customPurpleLight: #5a189a;
+  --color-customPurpleLighter: #7b2cbf;
+  --color-customPurpleLightest: #9d4edd; */
+}
